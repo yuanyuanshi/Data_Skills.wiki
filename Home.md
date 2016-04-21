@@ -15,6 +15,7 @@ For Detroit, 358 jobs are found and 23 keywords found, the top five required ski
 
 Below is a pic of the percentage of the skills being looked for at San Francisco, New York and Seattle. Blue for New York, orange for San Francisco and green for Seattle.
 ![](https://github.com/yuanyuanshi/Data_Skills/blob/master/Data%20Scientist%20Skills%20Required.png)
+
 I gathered the data and stored them as a csv file. 
 
 Different cities prefer different data science skills and the requirements varies over time, the results I present here are for April 2016. Besides, the data scientist title includes positions for data analyst and data engineer, and different kinds of companies put different emphasis on the skills.
